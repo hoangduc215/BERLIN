@@ -1,4 +1,4 @@
-# HMD — Hoàng Minh Đức (Personal Portfolio 2026)
+# BERLIN — Hoàng Minh Đức (Personal Portfolio 2026)
 
 Website portfolio cá nhân của **Hoàng Minh Đức**, được thiết kế theo phong cách **Warm Minimalism & Modern Editorial** — lưu giữ câu chuyện cá nhân, hành trình học vấn, sở thích (Bóng đá & Lionel Messi, Nhạc Rap, Công nghệ thông tin), nhật ký hình ảnh và video.
 
@@ -7,7 +7,7 @@ Website portfolio cá nhân của **Hoàng Minh Đức**, được thiết kế 
 ## Cấu trúc thư mục
 
 ```text
-HMD/
+BERLIN/
 ├── .github/workflows/deploy.yml   # Workflow tự động build & deploy lên GitHub Pages
 ├── assets/
 │   ├── images/
@@ -29,7 +29,7 @@ HMD/
 ├── index.html
 ├── 404.html
 ├── package.json
-└── vite.config.js                 # Cấu hình base path `/HMD/` cho GitHub Pages
+└── vite.config.js                 # Cấu hình base path `/BERLIN/` cho GitHub Pages
 ```
 
 ---
@@ -49,7 +49,7 @@ Website sử dụng **Vite** để phát triển và đóng gói production (kh�
 
 ## 2. Chạy website trên máy cá nhân (Local)
 
-Mở terminal tại thư mục dự án (`HMD`) và chạy:
+Mở terminal tại thư mục `BERLIN` và chạy:
 
 ```bash
 npm install
@@ -121,7 +121,7 @@ Kiểm tra build hoàn chỉnh trước khi đưa lên GitHub:
 npm run build
 ```
 
-Để xem thử bản build production (với base path `/HMD/`) ngay trên máy:
+Để xem thử bản build production (với base path `/BERLIN/`) ngay trên máy:
 
 ```bash
 npm run preview
@@ -131,15 +131,15 @@ npm run preview
 
 ## 6. Đưa source code lên GitHub
 
-1. Tạo một repository mới trên GitHub với tên **`HMD`** (chế độ Public để dùng GitHub Pages miễn phí).
-   > Lưu ý: Nếu bạn đặt tên repository khác `HMD`, hãy sửa dòng `base: command === 'build' || isPreview ? '/HMD/' : '/'` trong `vite.config.js` thành `'/TEN_REPO_CUA_BAN/'`.
-2. Đẩy toàn bộ code trong thư mục dự án lên nhánh `main`:
+1. Tạo một repository mới trên GitHub với tên chính xác là **`BERLIN`** (chế độ Public để dùng GitHub Pages miễn phí).
+   > Lưu ý: Nếu bạn đặt tên repository khác `BERLIN`, hãy sửa dòng `base: command === 'build' || isPreview ? '/BERLIN/' : '/'` trong `vite.config.js` thành `'/TEN_REPO_CUA_BAN/'`.
+2. Đẩy toàn bộ code trong thư mục `BERLIN` lên nhánh `main`:
    ```bash
    git init
    git add .
-   git commit -m "Initial commit: HMD personal portfolio"
+   git commit -m "Initial commit: BERLIN personal portfolio"
    git branch -M main
-   git remote add origin https://github.com/<username>/HMD.git
+   git remote add origin https://github.com/<username>/BERLIN.git
    git push -u origin main
    ```
 
@@ -149,10 +149,10 @@ npm run preview
 
 Dự án đã có sẵn GitHub Actions workflow tại `.github/workflows/deploy.yml`.
 
-1. Vào repository **`HMD`** trên GitHub → chọn tab **Settings**.
+1. Vào repository **`BERLIN`** trên GitHub → chọn tab **Settings**.
 2. Ở menu bên trái, chọn **Pages**.
 3. Tại mục **Build and deployment → Source**, chọn **GitHub Actions**.
-4. Chờ workflow **Deploy HMD to GitHub Pages** ở tab **Actions** chạy xong (khoảng 1 phút).
+4. Chờ workflow **Deploy BERLIN to GitHub Pages** ở tab **Actions** chạy xong (khoảng 1 phút).
 
 ---
 
@@ -161,7 +161,7 @@ Dự án đã có sẵn GitHub Actions workflow tại `.github/workflows/deploy.
 Sau khi workflow hoàn tất, truy cập địa chỉ:
 
 ```text
-https://<username>.github.io/HMD/
+https://<username>.github.io/BERLIN/
 ```
 
 Kiểm tra các mục:

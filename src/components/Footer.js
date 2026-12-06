@@ -3,7 +3,7 @@ export function renderFooter() {
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          <div class="footer-brand">HMD — HOÀNG MINH ĐỨC</div>
+          <div class="footer-brand">BERLIN — HOÀNG MINH ĐỨC</div>
           <p class="footer-passion">Made with passion.</p>
           <p class="footer-copy">© 2026 Hoàng Minh Đức.</p>
         </div>

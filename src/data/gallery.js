@@ -101,7 +101,7 @@ export function getGalleryItems() {
     const filename = path.split('/').pop();
     const meta = GALLERY_METADATA[filename] || {
       title: filename.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' '),
-      caption: 'Khoảnh khắc được lưu giữ trong nhật ký hình ảnh HMD.',
+      caption: 'Khoảnh khắc được lưu giữ trong nhật ký hình ảnh BERLIN.',
       category: 'life',
       categoryLabel: 'Đời sống',
       year: '2026',

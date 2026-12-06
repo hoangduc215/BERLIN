@@ -1,4 +1,4 @@
-name: Deploy HMD to GitHub Pages
+name: Deploy BERLIN to GitHub Pages
 
 on:
   push:
