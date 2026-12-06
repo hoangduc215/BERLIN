@@ -27,7 +27,7 @@ function mountApp() {
     </div>
     <div class="intro-curtain" id="intro-curtain" aria-hidden="true">
       <div class="intro-curtain__inner">
-        <span class="intro-curtain__word">BERLIN</span>
+        <span class="intro-curtain__word">HMD</span>
         <span class="intro-curtain__sub">Hoàng Minh Đức • 2026</span>
       </div>
     </div>

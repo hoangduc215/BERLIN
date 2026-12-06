@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig(({ command, isPreview }) => ({
-  // Repository name on GitHub Pages is BERLIN -> https://<username>.github.io/BERLIN/
-  base: command === 'build' || isPreview ? '/BERLIN/' : '/',
+  // Repository name on GitHub Pages is HMD -> https://<username>.github.io/HMD/
+  base: command === 'build' || isPreview ? '/HMD/' : '/',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',

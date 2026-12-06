@@ -1,8 +1,8 @@
 {
-  "name": "berlin-portfolio",
+  "name": "hmd-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "BERLIN — Personal Portfolio Website of Hoàng Minh Đức (2026)",
+  "description": "HMD — Personal Portfolio Website of Hoàng Minh Đức (2026)",
   "type": "module",
   "scripts": {
     "dev": "vite",

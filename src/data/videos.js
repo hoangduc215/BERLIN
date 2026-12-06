@@ -32,7 +32,7 @@ export function getLocalVideoUrl(filename) {
 
 export const VIDEO_ITEMS = [
   {
-    id: 'berlin-reel-01',
+    id: 'hmd-reel-01',
     index: '01',
     title: 'Golden Hour — Nhịp sống & Sân cỏ',
     category: 'Football & Mood',
@@ -48,7 +48,7 @@ export const VIDEO_ITEMS = [
     reelSubtitle: 'Cảm hứng bóng đá • Ánh đèn sân cỏ lúc chạng vạng',
   },
   {
-    id: 'berlin-reel-02',
+    id: 'hmd-reel-02',
     index: '02',
     title: 'Late Night Flow — Âm nhạc & Công nghệ',
     category: 'Rap & Craft',
@@ -64,7 +64,7 @@ export const VIDEO_ITEMS = [
     reelSubtitle: 'Nhạc Rap & Công nghệ • Nhịp điệu cuối ngày',
   },
   {
-    id: 'berlin-reel-03',
+    id: 'hmd-reel-03',
     index: '03',
     title: 'Hoành Sơn đến Huế — Hành trình 2022–2026',
     category: 'Personal Story',

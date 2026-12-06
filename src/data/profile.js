@@ -4,7 +4,7 @@
  */
 
 export const PROFILE = {
-  brand: 'BERLIN',
+  brand: 'HMD',
   fullName: 'Hoàng Minh Đức',
   shortName: 'Đức',
   birthDate: '21/05/2003',
@@ -69,7 +69,7 @@ export const JOURNEY = [
     period: '2026 — Nay',
     location: 'Độc lập & Linh hoạt',
     summary:
-      'Tập trung vào công việc tự do, không ngừng trau dồi kỹ năng công nghệ, tận hưởng bóng đá, âm nhạc và xây dựng thế giới riêng mang dấu ấn BERLIN.',
+      'Tập trung vào công việc tự do, không ngừng trau dồi kỹ năng công nghệ, tận hưởng bóng đá, âm nhạc và xây dựng thế giới riêng mang dấu ấn HMD.',
   },
 ];
 

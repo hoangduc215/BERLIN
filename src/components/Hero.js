@@ -55,7 +55,7 @@ export function renderHero() {
               <img
                 class="hero__media"
                 src="${heroImg}"
-                alt="Khung hình nghệ thuật đại diện cho không gian cá nhân BERLIN — Hoàng Minh Đức"
+                alt="Khung hình nghệ thuật đại diện cho không gian cá nhân HMD — Hoàng Minh Đức"
                 width="900"
                 height="1200"
                 fetchpriority="high"

@@ -31,8 +31,8 @@ export function renderHeader() {
 
     <header class="site-header" id="site-header">
       <div class="container header-inner">
-        <a class="brand-mark" href="#hero" aria-label="BERLIN — Trang chủ">
-          <span class="brand-mark__word">BERLIN</span>
+        <a class="brand-mark" href="#hero" aria-label="HMD — Trang chủ">
+          <span class="brand-mark__word">HMD</span>
           <span class="brand-mark__tag">Archive ’26</span>
         </a>
 
@@ -56,7 +56,7 @@ export function renderHeader() {
 
     <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
       <div class="mobile-drawer__top">
-        <span class="brand-mark__word" style="color: var(--bg-ivory)">BERLIN</span>
+        <span class="brand-mark__word" style="color: var(--bg-ivory)">HMD</span>
         <button
           type="button"
           class="mobile-drawer__close"
