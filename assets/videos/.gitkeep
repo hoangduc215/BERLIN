@@ -1,0 +1,2 @@
+# Đặt các file video cá nhân (.mp4, .webm) vào thư mục này.
+# Sau đó khai báo tên file trong src/data/videos.js (sourceType: 'local', localFile: 'ten-video.mp4').

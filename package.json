@@ -1,0 +1,19 @@
+{
+  "name": "berlin-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "BERLIN — Personal Portfolio Website of Hoàng Minh Đức (2026)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "lucide": "^0.475.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

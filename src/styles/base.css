@@ -1,0 +1,240 @@
+/* ==========================================================================
+   BERLIN — Editorial Design System & Base Styles
+   Palette: Warm Ivory, Cream, Beige, Terracotta, Burnt Orange, Dark Espresso
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --bg-ivory: #f7f3eb;
+  --bg-cream: #efe8da;
+  --bg-beige: #e4d9c6;
+  --bg-sand: #d5c6ae;
+  --surface-card: #f3ede1;
+  --surface-elevated: #fbf8f2;
+
+  --text-espresso: #1f1916;
+  --text-umber: #4b3e35;
+  --text-muted: #76675c;
+
+  --accent-terracotta: #c45c3e;
+  --accent-burnt: #d96b27;
+  --accent-rust: #9f4329;
+  --accent-olive: #687158;
+
+  --border-subtle: rgba(31, 25, 22, 0.11);
+  --border-medium: rgba(31, 25, 22, 0.22);
+  --shadow-warm: 0 22px 60px -24px rgba(31, 25, 22, 0.22);
+  --shadow-soft: 0 10px 30px -14px rgba(31, 25, 22, 0.14);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+  --section-space: clamp(5rem, 10vw, 9.5rem);
+
+  /* Radii & Transitions */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+  color: var(--text-espresso);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-espresso);
+  background-color: var(--bg-ivory);
+  overflow-x: hidden;
+  selection-background-color: var(--accent-terracotta);
+}
+
+::selection {
+  background-color: var(--accent-terracotta);
+  color: var(--bg-ivory);
+}
+
+img,
+picture,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote {
+  margin: 0;
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-terracotta);
+  outline-offset: 3px;
+}
+
+/* Skip to content link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.75rem 1.25rem;
+  background: var(--text-espresso);
+  color: var(--bg-ivory);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: top 0.25s var(--ease-editorial);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Subtle paper grain overlay */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Container & Section Commons */
+.container {
+  width: min(100% - (var(--gutter) * 2), var(--container-max));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-space);
+}
+
+.section--cream {
+  background-color: var(--bg-cream);
+}
+
+.section--beige {
+  background-color: var(--bg-beige);
+}
+
+.section-header {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4.25rem);
+}
+
+@media (min-width: 900px) {
+  .section-header--split {
+    grid-template-columns: 1fr minmax(260px, 420px);
+    align-items: end;
+    gap: 3rem;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-rust);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background-color: var(--accent-terracotta);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-variation-settings: 'opsz' 72, 'SOFT' 40;
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--text-espresso);
+}
+
+.section-title em {
+  font-style: italic;
+  color: var(--accent-terracotta);
+}
+
+.section-lead {
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  color: var(--text-umber);
+  max-width: 48ch;
+}
+
+/* Lock body scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EB" />
+      <stop offset="60%" stop-color="#EAE0CE" />
+      <stop offset="100%" stop-color="#D9C8B0" />
+    </linearGradient>
+    <linearGradient id="archShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D221D" />
+      <stop offset="100%" stop-color="#58372B" />
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7E5CA" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#D96B27" stop-opacity="0.12" />
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.065" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <!-- Sunlit Courtyard Wall -->
+  <rect width="1200" height="900" fill="url(#wallGrad)" />
+
+  <!-- Terracotta Roof Overhang -->
+  <polygon points="0,0 1200,0 1200,150 0,110" fill="#B64F33" />
+  <line x1="0" y1="110" x2="1200" y2="150" stroke="#1F1916" stroke-opacity="0.28" stroke-width="4" />
+
+  <!-- Architectural Arches -->
+  <path d="M170 740 L170 400 A155 155 0 0 1 480 400 L480 740 Z" fill="url(#archShadow)" />
+  <path d="M210 740 L210 415 A115 115 0 0 1 440 415 L440 740 Z" fill="#C45C3E" opacity="0.28" />
+
+  <path d="M640 740 L640 430 A135 135 0 0 1 910 430 L910 740 Z" fill="#DFD2BE" stroke="#1F1916" stroke-opacity="0.16" stroke-width="2" />
+  <path d="M675 740 L675 445 A100 100 0 0 1 875 445 L875 740 Z" fill="#3B2B23" opacity="0.88" />
+
+  <!-- Stone Courtyard Floor -->
+  <rect y="740" width="1200" height="160" fill="#D4C4AC" />
+  <line x1="0" y1="740" x2="1200" y2="740" stroke="#1F1916" stroke-opacity="0.18" stroke-width="2" />
+
+  <!-- Diagonal Golden Sunlight & Botanical Shadows -->
+  <polygon points="320,120 820,140 1200,740 620,740" fill="url(#sunBeam)" />
+  <g opacity="0.22" fill="#1F1916">
+    <ellipse cx="980" cy="310" rx="140" ry="28" transform="rotate(-24 980 310)" />
+    <ellipse cx="1020" cy="370" rx="165" ry="26" transform="rotate(-14 1020 370)" />
+    <ellipse cx="950" cy="440" rx="135" ry="22" transform="rotate(-32 950 440)" />
+    <ellipse cx="1040" cy="510" rx="120" ry="20" transform="rotate(-18 1040 510)" />
+  </g>
+
+  <!-- Minimalist Ceramic Planter -->
+  <path d="M535 660 L585 660 L575 740 L545 740 Z" fill="#C45C3E" />
+  <circle cx="560" cy="635" r="28" fill="#687158" opacity="0.82" />
+
+  <rect width="1200" height="900" filter="url(#grain)" />
+</svg>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Không tìm thấy trang | BERLIN</title>
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-ivory: #f7f3eb;
+        --bg-cream: #efe8da;
+        --text-espresso: #1f1916;
+        --text-umber: #4b3e35;
+        --accent-terracotta: #c45c3e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 2rem;
+        background-color: var(--bg-ivory);
+        color: var(--text-espresso);
+        font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+        text-align: center;
+      }
+      .card {
+        max-width: 560px;
+        padding: 3rem 2.25rem;
+        border-radius: 22px;
+        background-color: var(--bg-cream);
+        border: 1px solid rgba(31, 25, 22, 0.12);
+      }
+      .code {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.78rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--accent-terracotta);
+      }
+      h1 {
+        font-family: 'Fraunces', Georgia, serif;
+        font-size: clamp(3rem, 8vw, 5rem);
+        font-weight: 400;
+        line-height: 1;
+        margin: 0.75rem 0 1rem;
+      }
+      p {
+        color: var(--text-umber);
+        line-height: 1.7;
+        margin: 0 0 2rem;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.9rem 1.75rem;
+        border-radius: 999px;
+        background-color: var(--text-espresso);
+        color: var(--bg-ivory);
+        text-decoration: none;
+        font-weight: 500;
+        transition: background-color 0.25s ease;
+      }
+      a:hover {
+        background-color: var(--accent-terracotta);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <span class="code">Error 404 • Archive</span>
+      <h1>Trang không tồn tại</h1>
+      <p>
+        Đường dẫn bạn đang tìm không có trong lưu trữ của BERLIN — Hoàng Minh Đức.
+        Hãy quay lại trang chính để khám phá tiếp câu chuyện.
+      </p>
+      <a href="%BASE_URL%">Quay về BERLIN</a>
+    </main>
+  </body>
+</html>
